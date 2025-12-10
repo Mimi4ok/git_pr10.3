@@ -1,0 +1,10 @@
+3
+Smith
+J.D.
+5 4 5 3 5
+Brown
+A.B.
+5 5 5 5 5
+Taylor
+C.K.
+3 4 2 5 3
